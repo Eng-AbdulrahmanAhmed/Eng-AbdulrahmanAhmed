@@ -26,7 +26,7 @@
 - 🔭 I'm currently working on: **AI Voice Agents**
 - 🌱 I'm currently learning: **DevOps**
 - 💡 Interested in: **Full-Stack Development**
-- 🎯 2026 goal: **Becoming a better person**
+- 🎯 2026 goal: **Learn DevOps and System Design**
 - 📫 Reach me at: [abdulrahman.ahmed.business@gmail.com](mailto:abdulrahman.ahmed.business@gmail.com)
 
 ---
