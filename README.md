@@ -84,7 +84,7 @@
 ### Backend
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Backend technologies" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" alt="Backend technologies" />
 </div>
 
 ### Databases & Backend Services
