@@ -1,16 +1,16 @@
+<div align="center">
+
 # Hey 👋, I'm Abdulrahman Ahmed
 
 ### Full-Stack Developer | AI Engineering Enthusiast | Problem Solver
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Applications;Exploring+AI+Voice+Agents;Learning+System+Design+%26+DevOps;Turning+Ideas+Into+Working+Software" alt="Typing SVG" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Applications;Exploring+AI+Voice+Agents;Learning+System+Design+%26+DevOps;Turning+Ideas+Into+Working+Software" alt="Typing SVG" />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdulrahman-ahmed-a3464b224/">LinkedIn</a> •
-  <a href="mailto:abdulrahman.ahmed.business@gmail.com">Email</a> •
-  <a href="https://github.com/Eng-AbdulrahmanAhmed">GitHub</a>
-</p>
+<a href="https://www.linkedin.com/in/abdulrahman-ahmed-a3464b224/">LinkedIn</a> •
+<a href="mailto:abdulrahman.ahmed.business@gmail.com">Email</a> •
+<a href="https://github.com/Eng-AbdulrahmanAhmed">GitHub</a>
+
+</div>
 
 ---
 
@@ -22,7 +22,7 @@ I'm a developer passionate about building practical software, understanding how 
 - 🌱 Currently learning: **DevOps, Cloud Computing, and System Design**
 - 💻 Main interests: **Full-Stack Development, Backend Engineering, and AI**
 - 🧠 I enjoy understanding the engineering behind the code, not just making things work.
-- 🎯 2026 goal: Become a stronger software engineer through real-world projects and deeper technical knowledge.
+- 🎯 My goal: Become a stronger software engineer through real-world projects and deeper technical knowledge.
 - 📫 Contact: [abdulrahman.ahmed.business@gmail.com](mailto:abdulrahman.ahmed.business@gmail.com)
 
 ---
@@ -91,10 +91,10 @@ I'm a developer passionate about building practical software, understanding how 
 
 ---
 
-## 🐍 Contribution Activity
+## 📈 Isometric Contribution Calendar
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Eng-AbdulrahmanAhmed/Eng-AbdulrahmanAhmed/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" />
+  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D GitHub Contribution Calendar" />
 </p>
 
 ---
@@ -113,8 +113,10 @@ I'm a developer passionate about building practical software, understanding how 
   </a>
 </p>
 
-<h3 align="center">💻 Building things. Solving problems. Learning every day.</h3>
+<div align="center">
 
-<p align="center">
-  <i>Designed with ☕ and curiosity.</i>
-</p>
+### 💻 Building things. Solving problems. Learning every day.
+
+*Designed with ☕ and curiosity.*
+
+</div>
