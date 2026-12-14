@@ -90,7 +90,7 @@
 ### Databases & Backend Services
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,sqlite,render&theme=dark" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,sqlite&theme=dark" alt="Databases" />
 </div>
 
 ### Tools & Platforms
