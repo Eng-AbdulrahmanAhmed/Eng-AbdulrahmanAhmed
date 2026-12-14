@@ -91,9 +91,7 @@ I'm a developer passionate about building practical software, understanding how 
 
 ---
 
-## 📈 Isometric Contribution Calendar
-
-![3D Contribution Calendar](./profile-3d-contrib/profile-night-rainbow.svg)
+![3D Contribution Calendar](./profile-3d-contrib/profile-night-green.svg)
 
 ---
 
