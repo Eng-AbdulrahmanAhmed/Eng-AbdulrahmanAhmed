@@ -93,13 +93,7 @@ I'm a developer passionate about building practical software, understanding how 
 
 ## 📈 Isometric Contribution Calendar
 
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/Eng-AbdulrahmanAhmed/Eng-AbdulrahmanAhmed/main/profile-3d-contrib/profile-night-rainbow.svg"
-    alt="3D GitHub Contribution Calendar"
-    width="100%"
-  />
-</p>
+![3D Contribution Calendar](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ---
 
