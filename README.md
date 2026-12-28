@@ -3,7 +3,7 @@
 # Hey 👋, I'm Abdulrahman Ahmed
 
 ### Full-Stack Developer | AI Engineering Enthusiast | Problem Solver
-
+ 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Applications;Exploring+AI+Voice+Agents;Learning+System+Design+%26+DevOps;Turning+Ideas+Into+Working+Software" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/abdulrahman-ahmed-a3464b224/">LinkedIn</a> •
