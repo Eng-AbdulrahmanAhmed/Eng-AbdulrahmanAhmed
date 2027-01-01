@@ -1,118 +1,49 @@
-<div align="center">
-
-# Hey 👋, I'm Abdulrahman Ahmed
-
-### Full-Stack Developer | AI Engineering Enthusiast | Problem Solver
- 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Applications;Exploring+AI+Voice+Agents;Learning+System+Design+%26+DevOps;Turning+Ideas+Into+Working+Software" alt="Typing SVG" />
-
-<a href="https://www.linkedin.com/in/abdulrahman-ahmed-a3464b224/">LinkedIn</a> •
-<a href="mailto:abdulrahman.ahmed.business@gmail.com">Email</a> •
-<a href="https://github.com/Eng-AbdulrahmanAhmed">GitHub</a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-I'm a developer passionate about building practical software, understanding how systems work, and continuously improving my engineering skills.
-
-- 🔭 Currently building: **AI-powered Voice Agents and Restaurant Systems**
-- 🌱 Currently learning: **DevOps, Cloud Computing, and System Design**
-- 💻 Main interests: **Full-Stack Development, Backend Engineering, and AI**
-- 🧠 I enjoy understanding the engineering behind the code, not just making things work.
-- 🎯 My goal: Become a stronger software engineer through real-world projects and deeper technical knowledge.
-- 📫 Contact: [abdulrahman.ahmed.business@gmail.com](mailto:abdulrahman.ahmed.business@gmail.com)
-
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
+<img src="./assets/hero.svg" alt="Animated browser window at github.com/Eng-AbdulrahmanAhmed where a portfolio page builds itself around the headline Abdulrahman Ahmed, Software engineer. Web development and AI solutions, with a project card, an activity chart and an AI assistant reply typing in." width="100%">
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python&theme=dark" alt="Programming languages" />
+  <a href="https://www.linkedin.com/in/abdulrahman-ahmed-a3464b224/">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:abdulrahman.ahmed.business@gmail.com">Email</a>
 </p>
 
-### Frontend Development
+I'm Abdulrahman, a software engineer specialising in web development. I also build AI solutions, from LLM features to agents, and I'm currently learning DevOps, cloud computing and system design. I care about the engineering behind the code: knowing why a system works, not only that it runs.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,vite&theme=dark" alt="Frontend technologies" />
-</p>
+## How I build
 
-### Backend Development
+<img src="./assets/pipeline.svg" alt="Animated diagram of how a request travels: a React and Next.js browser calls a Node.js and NestJS API, which queries a PostgreSQL database and can call an AI layer with LLMs and agents. Amber pulses show the request going out and teal pulses show the response coming back, ending with 200 OK in the browser." width="100%">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs&theme=dark" alt="Backend technologies" />
-</p>
+Most of what I build follows this path: a React or Next.js front end calls a Node.js API, which talks to the database and sends back a response. When a feature needs AI, the API calls an LLM or an agent and folds the result into that same response.
 
-### Databases & Backend Services
+## Projects
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,sqlite&theme=dark" alt="Databases" />
-</p>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [Translation App](https://github.com/Eng-AbdulrahmanAhmed/Solo-Project-Scrimba-Translation-APP) | AI-powered translation into French, Spanish or Japanese. A React and TypeScript front end sends text to an Express backend that calls an LLM through OpenRouter. | React, TypeScript, Express |
+| [Component Library](https://github.com/Eng-AbdulrahmanAhmed/Solo-Project-Scrimba-Component-Library-) | Typed, reusable banners and badges, with cards and testimonials in progress. | React, TypeScript, Vite |
+| [BMI Calculator Extension](https://github.com/Eng-AbdulrahmanAhmed/BMI-Calculator-Chrome-Extension) | A Manifest V3 Chrome extension that calculates BMI in metric and imperial units and shows the result on an animated gauge. | Vanilla JavaScript |
+| [CI/CD Practice](https://github.com/Eng-AbdulrahmanAhmed/CI-Practice) | An Express API practice repo with tests, Docker and a CI/CD workflow. | Node.js, Drizzle, GitHub Actions |
+| [Tenzies](https://github.com/Eng-AbdulrahmanAhmed/Tenzies-Game) | Roll and hold ten dice until they all match. | React |
+| [Assembly Game](https://github.com/Eng-AbdulrahmanAhmed/Assembly-Game) | Guess the word one letter at a time. | React |
 
-### Tools & Platforms
+Some of my work is in private repos, including an AI ordering assistant for a restaurant. Happy to walk through it if you ask.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux,figma,vitest&theme=dark" alt="Development tools" />
-</p>
+## Stack
 
----
+<img src="./assets/stack.svg" alt="Animated stack board with five left-aligned rows: Languages (JavaScript, TypeScript, Python), Frontend (HTML, CSS, React, Next.js, Tailwind, Vite), Backend (Node.js, Express, NestJS), Data (PostgreSQL, Supabase, MySQL, MongoDB, SQLite) and Tools (Git, Docker, Linux, Postman, Figma, Vitest). A pointer visits each chip in turn." width="100%">
 
-## 🚀 Featured Projects
+<details>
+<summary>Stack as plain text</summary>
 
-<p align="center">
-  <a href="https://github.com/Eng-AbdulrahmanAhmed/Solo-Project-Scrimba-Component-Library-">
-    <img src="https://img.shields.io/badge/Component%20Library-View%20Project-2f80ed?style=for-the-badge&logo=github" alt="Component Library" />
-  </a>
-</p>
+- **Languages:** JavaScript, TypeScript, Python
+- **Frontend:** HTML, CSS, React, Next.js, Tailwind, Vite
+- **Backend:** Node.js, Express, NestJS
+- **Data:** PostgreSQL, Supabase, MySQL, MongoDB, SQLite
+- **Tools:** Git, Docker, Linux, Postman, Figma, Vitest
 
-<p align="center">
-  <a href="https://github.com/Eng-AbdulrahmanAhmed/Tenzies-Game">
-    <img src="https://img.shields.io/badge/Tenzies%20Game-View%20Project-6c63ff?style=for-the-badge&logo=github" alt="Tenzies Game" />
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <a href="https://github.com/Eng-AbdulrahmanAhmed">
-    <img src="https://img.shields.io/badge/More%20Projects-Explore%20GitHub-181717?style=for-the-badge&logo=github" alt="More projects" />
-  </a>
-</p>
+## My year on GitHub
 
----
+<img src="./assets/contributions.svg" alt="Flat contribution dial showing daily contributions over the last 12 months, with the busiest day, active days and longest streak." width="100%">
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=Eng-AbdulrahmanAhmed&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
-</p>
-
----
-
-![3D Contribution Calendar](./profile-3d-contrib/profile-night-green.svg)
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/abdulrahman-ahmed-a3464b224/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:abdulrahman.ahmed.business@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/Eng-AbdulrahmanAhmed">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<div align="center">
-
-### 💻 Building things. Solving problems. Learning every day.
-
-*Designed with ☕ and curiosity.*
-
-</div>
+<a href="mailto:abdulrahman.ahmed.business@gmail.com"><img src="./assets/footer.svg" alt="A terminal prompt typing a git commit message that says see you in the next one, with a blinking cursor. Click to email Abdulrahman." width="100%"></a>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-labelledby="footerTitle footerDesc">
+  <title id="footerTitle">git commit -m "see you in the next one"</title>
+  <desc id="footerDesc">A terminal prompt types git commit -m "see you in the next one" with a blinking amber block cursor, clears it, and loops. A small line below reads: or email abdulrahman.ahmed.business@gmail.com.</desc>
+  <style><![CDATA[
+text { -webkit-font-smoothing: antialiased; }
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.panel { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+
+.typeReveal {
+  width: 39ch;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  font-size: 20px;
+  transform-box: fill-box;
+  transform-origin: 0 50%;
+  animation: typeCmd 7.5s steps(39, end) infinite;
+}
+@keyframes typeCmd {
+  0%, 5.333% { transform: scaleX(0); }
+  40%, 72% { transform: scaleX(1); }
+  78.667%, 100% { transform: scaleX(0); }
+}
+
+.caretMove {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+  font-size: 20px;
+  animation: moveCaret 7.5s steps(39, end) infinite;
+}
+@keyframes moveCaret {
+  0%, 5.333% { transform: translateX(0); }
+  40%, 72% { transform: translateX(39ch); }
+  78.667%, 100% { transform: translateX(0); }
+}
+.caretBlink {
+  animation: blinkCaret 1.05s steps(1, end) infinite;
+}
+@keyframes blinkCaret {
+  0%, 55% { opacity: 1; }
+  56%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typeReveal, .caretMove, .caretBlink { animation: none !important; }
+  .typeReveal { transform: none !important; }
+  .caretMove { transform: translateX(39ch) !important; }
+  .caretBlink { opacity: 1 !important; }
+}
+]]></style>
+  <defs>
+    <clipPath id="cmdClip"><rect class="typeReveal" x="218" y="32" width="482" height="40"/></clipPath>
+  </defs>
+  <rect class="panel" x="0.5" y="0.5" width="899" height="119" rx="14"/>
+
+  <text x="194" y="59" class="mono" font-size="20" font-weight="700" fill="#ffb454">$</text>
+  <g clip-path="url(#cmdClip)">
+    <text x="218" y="59" class="mono" font-size="20" fill="#e6edf3">git commit -m <tspan fill="#ffb454">"see you in the next one"</tspan></text>
+  </g>
+  <g class="caretMove"><rect class="caretBlink" x="218" y="42" width="10" height="22" rx="1.5" fill="#ffb454"/></g>
+
+  <text x="450" y="91" text-anchor="middle" class="mono" font-size="14" fill="#8b949e">or email <tspan fill="#c9d1d9">abdulrahman.ahmed.business@gmail.com</tspan></text>
+</svg>

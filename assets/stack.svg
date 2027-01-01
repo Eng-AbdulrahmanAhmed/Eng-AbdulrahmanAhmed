@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="stackTitle stackDesc">
+  <title id="stackTitle">Tech stack board</title>
+  <desc id="stackDesc">A stack board with five left-aligned rows of tech names. Languages: JavaScript, TypeScript, Python. Frontend: HTML, CSS, React, Next.js, Tailwind, Vite. Backend: Node.js, Express, NestJS. Data: PostgreSQL, Supabase, MySQL, MongoDB, SQLite. Tools: Git, Docker, Linux, Postman, Figma, Vitest. A pointer visits each chip in turn, highlighting it as it goes.</desc>
+  <style><![CDATA[
+text { -webkit-font-smoothing: antialiased; }
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+.panel { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+.chip { fill: #111820; stroke: #30363d; stroke-width: 1; }
+
+.visit {
+  opacity: 0;
+  animation: visit 13.8s linear infinite;
+}
+@keyframes visit {
+  0% { opacity: 0; }
+  1% { opacity: 1; }
+  2.8% { opacity: 1; }
+  3.6%, 100% { opacity: 0; }
+}
+
+.cursor {
+  opacity: 0;
+  animation: cursorMove 13.8s linear infinite;
+}
+@keyframes cursorMove {
+  0.000% { opacity: 1; transform: translate(256px, 78px); }
+  3.188% { opacity: 1; transform: translate(256px, 78px); }
+  4.348% { opacity: 1; transform: translate(383px, 78px); }
+  7.536% { opacity: 1; transform: translate(383px, 78px); }
+  8.696% { opacity: 1; transform: translate(474px, 78px); }
+  11.884% { opacity: 1; transform: translate(474px, 78px); }
+  13.043% { opacity: 1; transform: translate(202px, 124px); }
+  16.232% { opacity: 1; transform: translate(202px, 124px); }
+  17.391% { opacity: 1; transform: translate(266px, 124px); }
+  20.580% { opacity: 1; transform: translate(266px, 124px); }
+  21.739% { opacity: 1; transform: translate(348px, 124px); }
+  24.928% { opacity: 1; transform: translate(348px, 124px); }
+  26.087% { opacity: 1; transform: translate(448px, 124px); }
+  29.275% { opacity: 1; transform: translate(448px, 124px); }
+  30.435% { opacity: 1; transform: translate(557px, 124px); }
+  33.623% { opacity: 1; transform: translate(557px, 124px); }
+  34.783% { opacity: 1; transform: translate(630px, 124px); }
+  37.971% { opacity: 1; transform: translate(630px, 124px); }
+  39.130% { opacity: 1; transform: translate(229px, 170px); }
+  42.319% { opacity: 1; transform: translate(229px, 170px); }
+  43.478% { opacity: 1; transform: translate(329px, 170px); }
+  46.667% { opacity: 1; transform: translate(329px, 170px); }
+  47.826% { opacity: 1; transform: translate(420px, 170px); }
+  51.014% { opacity: 1; transform: translate(420px, 170px); }
+  52.174% { opacity: 1; transform: translate(256px, 216px); }
+  55.362% { opacity: 1; transform: translate(256px, 216px); }
+  56.522% { opacity: 1; transform: translate(365px, 216px); }
+  59.710% { opacity: 1; transform: translate(365px, 216px); }
+  60.870% { opacity: 1; transform: translate(447px, 216px); }
+  64.058% { opacity: 1; transform: translate(447px, 216px); }
+  65.217% { opacity: 1; transform: translate(547px, 216px); }
+  68.406% { opacity: 1; transform: translate(547px, 216px); }
+  69.565% { opacity: 1; transform: translate(638px, 216px); }
+  72.754% { opacity: 1; transform: translate(638px, 216px); }
+  73.913% { opacity: 1; transform: translate(193px, 262px); }
+  77.101% { opacity: 1; transform: translate(193px, 262px); }
+  78.261% { opacity: 1; transform: translate(284px, 262px); }
+  81.449% { opacity: 1; transform: translate(284px, 262px); }
+  82.609% { opacity: 1; transform: translate(366px, 262px); }
+  85.797% { opacity: 1; transform: translate(366px, 262px); }
+  86.957% { opacity: 1; transform: translate(466px, 262px); }
+  90.145% { opacity: 1; transform: translate(466px, 262px); }
+  91.304% { opacity: 1; transform: translate(548px, 262px); }
+  94.493% { opacity: 1; transform: translate(548px, 262px); }
+  95.652% { opacity: 1; transform: translate(639px, 262px); }
+  98.841% { opacity: 1; transform: translate(639px, 262px); }
+  100.000% { opacity: 1; transform: translate(256px, 78px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .visit, .cursor { animation: none !important; opacity: 0 !important; }
+  .cursor { transform: none !important; }
+}
+]]></style>
+  <rect class="panel" x="0.5" y="0.5" width="899" height="299" rx="14"/>
+
+  <!-- Header -->
+  <text x="32" y="32" class="mono" font-size="15" font-weight="700" letter-spacing="1.4" fill="#ffb454">TECH STACK</text>
+  <text x="868" y="32" text-anchor="end" class="mono" font-size="14" letter-spacing=".5" fill="#8b949e">5 GROUPS / 23 TOOLS</text>
+  <line x1="24" y1="52" x2="876" y2="52" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Table rules -->
+  <g aria-hidden="true">
+        <line x1="24" y1="98" x2="876" y2="98" stroke="#1e252f" stroke-width="1"/>
+    <line x1="24" y1="144" x2="876" y2="144" stroke="#1e252f" stroke-width="1"/>
+    <line x1="24" y1="190" x2="876" y2="190" stroke="#1e252f" stroke-width="1"/>
+    <line x1="24" y1="236" x2="876" y2="236" stroke="#1e252f" stroke-width="1"/>
+    <line x1="140" y1="52" x2="140" y2="282" stroke="#21262d" stroke-width="1"/>
+    <line x1="24" y1="282" x2="876" y2="282" stroke="#21262d" stroke-width="1"/>
+  </g>
+
+  <!-- Group labels, chips and names -->
+  <g>
+        <text x="32" y="80" class="mono" font-size="14" font-weight="600" letter-spacing="1.1" fill="#8b949e">LANGUAGES</text>
+    <text x="32" y="126" class="mono" font-size="14" font-weight="600" letter-spacing="1.1" fill="#8b949e">FRONTEND</text>
+    <text x="32" y="172" class="mono" font-size="14" font-weight="600" letter-spacing="1.1" fill="#8b949e">BACKEND</text>
+    <text x="32" y="218" class="mono" font-size="14" font-weight="600" letter-spacing="1.1" fill="#8b949e">DATA</text>
+    <text x="32" y="264" class="mono" font-size="14" font-weight="600" letter-spacing="1.1" fill="#8b949e">TOOLS</text>
+        <rect class="chip" x="154" y="61" width="118" height="28" rx="8"/>
+    <text x="213" y="80" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">JavaScript</text>
+    <rect class="chip" x="281" y="61" width="118" height="28" rx="8"/>
+    <text x="340" y="80" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">TypeScript</text>
+    <rect class="chip" x="408" y="61" width="82" height="28" rx="8"/>
+    <text x="449" y="80" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Python</text>
+    <rect class="chip" x="154" y="107" width="64" height="28" rx="8"/>
+    <text x="186" y="126" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">HTML</text>
+    <rect class="chip" x="227" y="107" width="55" height="28" rx="8"/>
+    <text x="254.5" y="126" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">CSS</text>
+    <rect class="chip" x="291" y="107" width="73" height="28" rx="8"/>
+    <text x="327.5" y="126" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">React</text>
+    <rect class="chip" x="373" y="107" width="91" height="28" rx="8"/>
+    <text x="418.5" y="126" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Next.js</text>
+    <rect class="chip" x="473" y="107" width="100" height="28" rx="8"/>
+    <text x="523" y="126" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Tailwind</text>
+    <rect class="chip" x="582" y="107" width="64" height="28" rx="8"/>
+    <text x="614" y="126" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Vite</text>
+    <rect class="chip" x="154" y="153" width="91" height="28" rx="8"/>
+    <text x="199.5" y="172" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Node.js</text>
+    <rect class="chip" x="254" y="153" width="91" height="28" rx="8"/>
+    <text x="299.5" y="172" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Express</text>
+    <rect class="chip" x="354" y="153" width="82" height="28" rx="8"/>
+    <text x="395" y="172" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">NestJS</text>
+    <rect class="chip" x="154" y="199" width="118" height="28" rx="8"/>
+    <text x="213" y="218" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">PostgreSQL</text>
+    <rect class="chip" x="281" y="199" width="100" height="28" rx="8"/>
+    <text x="331" y="218" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Supabase</text>
+    <rect class="chip" x="390" y="199" width="73" height="28" rx="8"/>
+    <text x="426.5" y="218" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">MySQL</text>
+    <rect class="chip" x="472" y="199" width="91" height="28" rx="8"/>
+    <text x="517.5" y="218" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">MongoDB</text>
+    <rect class="chip" x="572" y="199" width="82" height="28" rx="8"/>
+    <text x="613" y="218" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">SQLite</text>
+    <rect class="chip" x="154" y="245" width="55" height="28" rx="8"/>
+    <text x="181.5" y="264" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Git</text>
+    <rect class="chip" x="218" y="245" width="82" height="28" rx="8"/>
+    <text x="259" y="264" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Docker</text>
+    <rect class="chip" x="309" y="245" width="73" height="28" rx="8"/>
+    <text x="345.5" y="264" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Linux</text>
+    <rect class="chip" x="391" y="245" width="91" height="28" rx="8"/>
+    <text x="436.5" y="264" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Postman</text>
+    <rect class="chip" x="491" y="245" width="73" height="28" rx="8"/>
+    <text x="527.5" y="264" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Figma</text>
+    <rect class="chip" x="573" y="245" width="82" height="28" rx="8"/>
+    <text x="614" y="264" text-anchor="middle" class="mono" font-size="14" font-weight="500" fill="#e6edf3">Vitest</text>
+  </g>
+
+  <!-- Visiting highlight -->
+  <g aria-hidden="true">
+        <rect class="visit" x="154" y="61" width="118" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:0.00s"/>
+    <rect class="visit" x="281" y="61" width="118" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:0.60s"/>
+    <rect class="visit" x="408" y="61" width="82" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:1.20s"/>
+    <rect class="visit" x="154" y="107" width="64" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:1.80s"/>
+    <rect class="visit" x="227" y="107" width="55" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:2.40s"/>
+    <rect class="visit" x="291" y="107" width="73" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:3.00s"/>
+    <rect class="visit" x="373" y="107" width="91" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:3.60s"/>
+    <rect class="visit" x="473" y="107" width="100" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:4.20s"/>
+    <rect class="visit" x="582" y="107" width="64" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:4.80s"/>
+    <rect class="visit" x="154" y="153" width="91" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:5.40s"/>
+    <rect class="visit" x="254" y="153" width="91" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:6.00s"/>
+    <rect class="visit" x="354" y="153" width="82" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:6.60s"/>
+    <rect class="visit" x="154" y="199" width="118" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:7.20s"/>
+    <rect class="visit" x="281" y="199" width="100" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:7.80s"/>
+    <rect class="visit" x="390" y="199" width="73" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:8.40s"/>
+    <rect class="visit" x="472" y="199" width="91" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:9.00s"/>
+    <rect class="visit" x="572" y="199" width="82" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:9.60s"/>
+    <rect class="visit" x="154" y="245" width="55" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:10.20s"/>
+    <rect class="visit" x="218" y="245" width="82" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:10.80s"/>
+    <rect class="visit" x="309" y="245" width="73" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:11.40s"/>
+    <rect class="visit" x="391" y="245" width="91" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:12.00s"/>
+    <rect class="visit" x="491" y="245" width="73" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:12.60s"/>
+    <rect class="visit" x="573" y="245" width="82" height="28" rx="8" fill="#ffb454" fill-opacity=".1" stroke="#ffb454" stroke-opacity=".9" stroke-width="1.3" style="animation-delay:13.20s"/>
+  </g>
+
+  <!-- Pointer -->
+  <g class="cursor" aria-hidden="true">
+    <path d="M0 0 L0 16.5 L4.4 12.6 L7.3 19.2 L10.3 17.8 L7.4 11.3 L13 11.3 Z" fill="#e6edf3" stroke="#0d1117" stroke-width="1.7" stroke-linejoin="round"/>
+  </g>
+</svg>
